@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://procuraambulance.com/og-image.jpg">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='18' fill='white'%3EP%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Procura Ambulance LLC","alternateName":"Procura Ambulance","url":"https://procuraambulance.com","telephone":"+17879957090","email":"breyes@procuraambulance.com","priceRange":"$$","areaServed":{"@type":"State","name":"Puerto Rico"},"serviceType":["Transporte médico privado","Traslado para diálisis","Traslado para quimioterapia","Alta hospitalaria","Traslado entre facilidades médicas","Citas médicas","Emergencias médicas"],"address":{"@type":"PostalAddress","streetAddress":"1386 Calle San Jacinto, Urb. Altamesa","addressLocality":"San Juan","addressRegion":"PR","postalCode":"00921","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":"18.4037","longitude":"-66.0636"},"contactPoint":[{"@type":"ContactPoint","telephone":"+17879957090","contactType":"customer service","availableLanguage":["Spanish","English"],"areaServed":"PR"},{"@type":"ContactPoint","telephone":"+17875018686","contactType":"customer service","availableLanguage":["Spanish","English"]}],"hasMap":"https://maps.google.com/?q=1386+Calle+San+Jacinto+Urb+Altamesa+San+Juan+PR+00921","medicalSpecialty":"Emergency","availableService":[{"@type":"MedicalTherapy","name":"Transporte para Diálisis"},{"@type":"MedicalTherapy","name":"Transporte para Quimioterapia"},{"@type":"MedicalTherapy","name":"Alta Hospitalaria"},{"@type":"MedicalTherapy","name":"Traslado entre Facilidades"},{"@type":"MedicalTherapy","name":"Citas Médicas"},{"@type":"MedicalTherapy","name":"Emergencias"}]}
+{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Procura Ambulance LLC","alternateName":"Procura Ambulance","url":"https://procuraambulance.com","telephone":"+17879957090","email":"breyes@procuraambulance.com","priceRange":"$$","areaServed":{"@type":"State","name":"Puerto Rico"},"serviceType":["Transporte médico privado","Traslado para diálisis","Traslado para quimioterapia","Traslado para radioterapia","Traslado a cámara hiperbárica","Traslado para estudios diagnósticos","Alta hospitalaria","Traslado entre facilidades médicas","Citas médicas","Emergencias médicas"],"address":{"@type":"PostalAddress","streetAddress":"1386 Calle San Jacinto, Urb. Altamesa","addressLocality":"San Juan","addressRegion":"PR","postalCode":"00921","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":"18.4037","longitude":"-66.0636"},"contactPoint":[{"@type":"ContactPoint","telephone":"+17879957090","contactType":"customer service","availableLanguage":["Spanish","English"],"areaServed":"PR"},{"@type":"ContactPoint","telephone":"+17875018686","contactType":"customer service","availableLanguage":["Spanish","English"]}],"hasMap":"https://maps.google.com/?q=1386+Calle+San+Jacinto+Urb+Altamesa+San+Juan+PR+00921","medicalSpecialty":"Emergency","availableService":[{"@type":"MedicalTherapy","name":"Transporte para Diálisis"},{"@type":"MedicalTherapy","name":"Transporte para Quimioterapia"},{"@type":"MedicalTherapy","name":"Radioterapia"},{"@type":"MedicalTherapy","name":"Cámara Hiperbárica"},{"@type":"MedicalTherapy","name":"Estudios Diagnósticos"},{"@type":"MedicalTherapy","name":"Alta Hospitalaria"},{"@type":"MedicalTherapy","name":"Traslado entre Facilidades"},{"@type":"MedicalTherapy","name":"Citas Médicas"},{"@type":"MedicalTherapy","name":"Emergencias"}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -307,6 +307,21 @@ footer{background:var(--ink);padding:.875rem 2.5rem}
           <p class="en">Comfortable, discreet transport for oncology patients.</p>
         </div></div>
         <div class="svc-row"><div>
+          <h3 class="es">Radioterapia</h3><h3 class="en">Radiotherapy</h3>
+          <p class="es">Traslados coordinados para cada sesión de su tratamiento, con recogido y regreso.</p>
+          <p class="en">Coordinated transfers for every session of your treatment, with pickup and return.</p>
+        </div></div>
+        <div class="svc-row"><div>
+          <h3 class="es">Cámara Hiperbárica</h3><h3 class="en">Hyperbaric Chamber</h3>
+          <p class="es">Traslados en ambulancia a sus sesiones de cámara hiperbárica, con paramédicos certificados.</p>
+          <p class="en">Ambulance transfers to your hyperbaric chamber sessions, with certified paramedics.</p>
+        </div></div>
+        <div class="svc-row"><div>
+          <h3 class="es">Estudios Diagnósticos</h3><h3 class="en">Diagnostic Studies</h3>
+          <p class="es">Traslados a resonancias, tomografías y otros estudios, con el cuidado que el paciente necesita.</p>
+          <p class="en">Transfers to MRIs, CT scans and other studies, with the care the patient needs.</p>
+        </div></div>
+        <div class="svc-row"><div>
           <h3 class="es">Altas Hospitalarias</h3><h3 class="en">Hospital Discharges</h3>
           <p class="es">Coordinamos con el hospital. A casa o centro de rehabilitación.</p>
           <p class="en">We coordinate with the hospital. Home or rehabilitation center.</p>
@@ -322,6 +337,8 @@ footer{background:var(--ink);padding:.875rem 2.5rem}
           <p class="en">Advanced intervention when the situation demands it.</p>
         </div></div>
       </div>
+      <p class="es" style="margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:15px;font-weight:400;color:var(--ink2);line-height:1.7">¿El paciente está encamado? Lo trasladamos en camilla, con paramédicos certificados, desde su cuarto hasta su tratamiento — y de regreso.</p>
+      <p class="en" style="margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:15px;font-weight:400;color:var(--ink2);line-height:1.7">Is the patient bedridden? We transfer them on a stretcher, with certified paramedics, from their room to their treatment — and back.</p>
     </div>
   </div>
 </section>
@@ -391,6 +408,9 @@ footer{background:var(--ink);padding:.875rem 2.5rem}
             <option value="cita">Cita médica</option>
             <option value="dialisis">Diálisis</option>
             <option value="quimio">Quimioterapia</option>
+            <option value="radioterapia">Radioterapia</option>
+            <option value="hiperbarica">Cámara hiperbárica</option>
+            <option value="estudios">Estudios diagnósticos</option>
             <option value="alta">Alta hospitalaria</option>
             <option value="traslado">Traslado entre facilidades</option>
             <option value="emergencia">Emergencia</option>
@@ -401,6 +421,9 @@ footer{background:var(--ink);padding:.875rem 2.5rem}
             <option value="appointment">Medical appointment</option>
             <option value="dialysis">Dialysis</option>
             <option value="chemo">Chemotherapy</option>
+            <option value="radiotherapy">Radiotherapy</option>
+            <option value="hyperbaric">Hyperbaric chamber</option>
+            <option value="studies">Diagnostic studies</option>
             <option value="discharge">Hospital discharge</option>
             <option value="transfer">Facility transfer</option>
             <option value="emergency">Emergency</option>
