@@ -1,0 +1,5 @@
+# robots.txt — Procura Ambulance
+User-agent: *
+Allow: /
+
+Sitemap: https://procuraambulance.com/sitemap.xml

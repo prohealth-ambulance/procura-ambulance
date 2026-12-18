@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap de Procura Ambulance (procuraambulance.com)
+  Hoy el sitio tiene una sola página. Al publicar cada página de servicio,
+  se añade su <url> aquí ANTES de subirla, con su fecha en <lastmod>.
+  Páginas de servicio planificadas (ver propuesta-paginas-servicios.md):
+    https://procuraambulance.com/transporte-para-dialisis/
+    https://procuraambulance.com/transporte-para-citas-medicas/
+    https://procuraambulance.com/altas-hospitalarias/
+    https://procuraambulance.com/traslados-entre-hospitales/
+    https://procuraambulance.com/transporte-para-quimioterapia/
+    https://procuraambulance.com/transporte-para-radioterapia/
+    https://procuraambulance.com/camara-hiperbarica/
+    https://procuraambulance.com/estudios-diagnosticos/
+    https://procuraambulance.com/transporte-en-camilla-y-silla-de-ruedas/
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://procuraambulance.com/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
